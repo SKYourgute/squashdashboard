@@ -1,0 +1,43 @@
+{
+  "name": "fijisquashtracker",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "~2.1.2",
+    "@react-navigation/bottom-tabs": "^7.18.3",
+    "@react-navigation/native": "^7.3.4",
+    "@react-navigation/stack": "^7.10.6",
+    "@types/uuid": "^9.0.0",
+    "date-fns": "^4.4.0",
+    "expo": "~54.0.35",
+    "expo-auth-session": "~6.1.5",
+    "expo-background-fetch": "~14.0.9",
+    "expo-constants": "~18.0.13",
+    "expo-notifications": "~0.31.2",
+    "expo-status-bar": "~2.2.3",
+    "expo-task-manager": "~14.0.9",
+    "expo-web-browser": "~14.1.6",
+    "react": "18.3.1",
+    "react-native": "0.77.3",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-get-random-values": "~1.11.0",
+    "react-native-reanimated": "~3.17.4",
+    "react-native-safe-area-context": "~5.4.0",
+    "react-native-screens": "~4.10.0",
+    "react-native-svg": "~15.11.2",
+    "uuid": "^9.0.0",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@types/react": "~18.3.12",
+    "sharp": "^0.35.2",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}

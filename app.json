@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Squash 1.0",
+    "slug": "squash-1-0",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fijichen.squash",
+      "infoPlist": {
+        "UIBackgroundModes": ["fetch"]
+      }
+    },
+    "android": {
+      "package": "com.fijichen.squash",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0f0a",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "fijisquash",
+    "plugins": [
+      "expo-web-browser"
+    ]
+  }
+}
